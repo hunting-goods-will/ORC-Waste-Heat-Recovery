@@ -1,4 +1,7 @@
-%% ORC Cycle Analysis - Part 1
+
+%% NOTE: CoolProp calls return Python objects in some MATLAB versions.
+%  If type errors occur, wrap each PropsSI call with double(), as in orc_part2.m.%% 
+ORC Cycle Analysis - Part 1
 % Working Fluid: R1233zd(E);
 % Heat Source: 150°C, Heat Sink: 25°C
 % Pump efficiency: 60%, Expander efficiency: 80%, HE efficiency: 90%
